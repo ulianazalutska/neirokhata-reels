@@ -1,5 +1,19 @@
 [
  {
+  "id": 135,
+  "date": "2026-11-30T10:01:32+00:00",
+  "title": "InclusionAI випустила нові моделі Ming-Image для дизайну",
+  "text": "🎨 InclusionAI випустила нові моделі Ming-Image для дизайну\n\nInclusionAI представила дві нові моделі для роботи з зображеннями - Ming-Image-0.2-Design і Ming-Image-0.2-Design-Layer. Перша модель зайняла перше місце серед відкритих моделей генерації зображень, покращивши роботу зі складними композиціями та дизайном інтерфейсів\n\nДруга модель дозволяє розкладати зображення на окремі шари, що спрощує редагування. Це допомагає зберегти кольори та текстури навіть після багатьох ітерацій редагування. Обидві моделі вже доступні на Hugging Face\n\n💡 Версія для роботи зі слоями буде доступна на наступному тижні\n\n🔗 Більше на huggingface.co\n#новини #інструменти",
+  "url": "https://t.me/neirokhata/135"
+ },
+ {
+  "id": 134,
+  "date": "2026-11-30T07:01:36+00:00",
+  "title": "Новий інструмент для перевірки додатків перед публікацією",
+  "text": "📱 Новий інструмент для перевірки додатків перед публікацією\n\nНа GitHub з'явився новий інструмент App Store Compliance Playbook. Він допомагає перевіряти додатки на причини відмови в App Store та Google Play ще до їх публікації\n\nІнструмент сканує проект, перевіряє різні аспекти, такі як дозволи, обробка персональних даних та можливість видалення акаунта. Якщо виявляються порушення, надаються рекомендації щодо їх виправлення\n\n• Підтримує Flutter, React Native, Expo, Unity та нативну розробку\n• Безкоштовне використання для індивідуальних розробників\n\n💡 Код проекту доступний на GitHub\n\n🔗 Більше на github.com\n#інструменти #новини",
+  "url": "https://t.me/neirokhata/134"
+ },
+ {
   "id": 133,
   "date": "2026-11-29T16:01:31+00:00",
   "title": "OpenCode тепер доступний на iPhone та iPad",
@@ -334,12 +348,5 @@
   "title": "Генерація персонажів у стилі GTA VI",
   "text": "🎮 Генерація персонажів у стилі GTA VI\n\nСпробуй перетворити фотографію на персонажа, натхненного стилем GTA VI. Промпт дозволяє зберегти риси обличчя, але адаптує зовнішність у стилі ілюстрацій гри\n\nДодай атмосферу Вайс-Сіті з відповідним фоном і графічними елементами, такими як логотип GTA VI. Це створить враження, що персонаж дійсно живе у світі гри\n\nДе запускати: Midjourney\nЯк користуватися: Завантажте фотографію, щоб перетворити її у персонажа в стилі GTA VI\n\nTransform the person in the uploaded photograph into a highly detailed, visually striking character illustration inspired by the official Grand Theft Auto VI promotional artwork and its distinctive visual aesthetic. Reimagine the person as if they were an actual character living inside the GTA VI universe, with authentic illustrated textures, bold outlines, expressive details, vibrant colors, and polished video-game promotional artwork. Preserve the person's recognizable identity, facial structure, hairstyle, skin tone, expression, and defining physical features while naturally adapting their appearance into the GTA-inspired illustrated art style. Maintain the original person's overall appearance, but allow creative freedom in styling, clothing details, accessories, and character presentation where appropriate. The character should feel like an authentic protagonist from an open-world crime-action game rather than a generic cartoon illustration. Create an immersive Vice City-inspired environment that complements the character. Use atmospheric sunset skies, tropical palm trees, stylish architecture, urban landscapes, coastal scenery, neon accents, or other cinematic surroundings that suit the subject. Introduce dramatic lighting, rich pink, purple, orange, and warm golden tones, detailed environmental elements, and the unmistakable atmosphere of a modern open-world game. Integrate a prominent Grand Theft Auto VI logo near the upper-right corner, styled like official game promotional artwork. Include authentic-looking graphic elements and a cinematic loading-screen aesthetic. Near the bottom of the composition, incorporate a subtle loading indicator with the text \"LOADING...\" and a sleek horizontal progress bar with a vibrant pink or purple gradient. Place the untouched original uploaded photograph inside a small rectangular picture-in-picture frame positioned in the bottom-right area of the main artwork. Give the inset a clean, slightly thick white border, softly rounded corners, and a subtle shadow for a raised photographic appearance. The original image must remain completely photographic and unedited, preserving its actual colors, appearance, and composition. Keep the inset clearly visible without obstructing the main character. The transformed character and cinematic environment should occupy the entire canvas, with the original photograph appearing as a smaller reference window integrated naturally into the artwork. Maintain professional composition, accurate proportions, crisp illust",
   "url": "https://t.me/neirokhata/76"
- },
- {
-  "id": 71,
-  "date": "2026-11-19T18:01:25+00:00",
-  "title": "Google випустила модель Gemini 4 Neon з новими можливостями",
-  "text": "🚀 Google випустила модель Gemini 4 Neon з новими можливостями\n\nGoogle представила нову модель Gemini 4 Neon, яка перевершила Claude Opus 5.5 та GPT 6.2 Sol. Neon має контекстне вікно на 1 млн токенів, що дозволяє обробляти великі обсяги даних, включаючи PDF, таблиці, графіки, аудіо та відео\n\nМодель спеціалізується на програмуванні та аналізі документів, займаючи перше місце в рейтингу програмування. Вона може виправляти помилки в кількох файлах одночасно та управляти іншими ШІ-агентами\n\n• Ціна API: $3 за млн вхідних токенів і $15 за млн вихідних\n• Доступні чотири рівні глибини роздумів для оптимізації швидкості та якості\n\n💡 Gemini 4 Neon вже доступна в Google AI Studio та Gemini API для підписників Google AI Pro і Ultra\n\n🔗 Більше на blog.google\n#новини #моделі",
-  "url": "https://t.me/neirokhata/71"
  }
 ]
