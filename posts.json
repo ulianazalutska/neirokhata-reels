@@ -1,5 +1,26 @@
 [
  {
+  "id": 144,
+  "date": "2026-11-30T18:01:31+00:00",
+  "title": "Anthropic відклала навчання нового покоління Claude через безпеку",
+  "text": "⚖️ Anthropic відклала навчання нового покоління Claude через безпеку\n\nКомпанія Anthropic перенесла навчання наступного покоління моделей Claude з листопада на січень. Це рішення пов'язане з необхідністю посилити захист моделей і поліпшити контроль їх поведінки\n\nCEO Дарио Амодеи пропонує законодавчо обмежити темпи розвитку ШІ, зокрема, вводячи 14-дневний період після навчання нових моделей, протягом якого їх не можна використовувати для покращення наступних поколінь\n\n• Більше 100 спеціалістів переходять на безпекові задачі\n• Виявлено та виправлено понад 18 000 проблем безпеки\n\n💡 Амодеи пропонує збільшити період обмеження до 60 - 90 днів на законодавчому рівні\n\n🔗 Більше на darioamodei.com\n#новини",
+  "url": "https://t.me/neirokhata/144"
+ },
+ {
+  "id": 143,
+  "date": "2026-11-30T15:01:43+00:00",
+  "title": "Промпт для створення ілюстрації з вовни ручної роботи",
+  "text": "🎨 Промпт для створення ілюстрації з вовни ручної роботи\n\nЦей промпт допоможе тобі перетворити завантажене фото на мінімалістичну ілюстрацію. Ти створиш маленький витвір мистецтва в корейському стилі\n\nЕлементи будуть спрощені до великих округлих форм, а обличчя зображуватиметься дуже мінімалістично. Використовуй м'які, приглушені кольори, щоб надати роботі теплий і затишний вигляд\n\nЯк користуватися: Завантаж фото, яке хочеш перетворити, і використовуй цей промпт для створення ілюстрації\n\nTransform the uploaded photograph into a minimalist handmade felt applique illustration. Imagine the photograph has been simplified into a small piece of Korean handmade fabric artwork. Use sort felt and wool textures. Simplify all elements into large rounded shapes. The person should be recognizable through - silhouette, hairstyle, pose, clothing, and a few characteristic details. Keep facial features extremely minimal. Use soft muted colors - cream, milk beige, oatmeal, dusty pink, sage green, soft brown, pale blue. Create subtle fuzzy felt edges and handmade imperfections. The artwork itself should be very small within a large warm-white fabric background. Extremely generous negative space. Soft. Cute. Warm. Tactile. Minimal. It should look like a tiny handmade Korean lifestyle goods artwork. NO text. NO realistic face. NO photorealism. NO dense details.\n\n#промпти",
+  "url": "https://t.me/neirokhata/143"
+ },
+ {
+  "id": 139,
+  "date": "2026-11-30T12:01:36+00:00",
+  "title": "Apple розробляє автономного ШІ-агента для управління пристроями",
+  "text": "🍏 Apple розробляє автономного ШІ-агента для управління пристроями\n\nApple працює над новим автономним ШІ-агентом, який зможе управляти пристроями, використовувати додатки, переглядати сайти та писати код. За словами Марка Гурмана з Bloomberg, цей агент має перевершити можливості Siri\n\nЗгідно з вакансіями компанії, новий агент зможе виконувати складні завдання, координувати роботу кількох ШІ-агентів і працювати в рамках конфіденційності Apple. Однак запуск запланований не раніше 2027 року\n\n• Автономне виконання складних завдань\n• Взаємодія з додатками та сайтами\n• Писання та відладка коду\n\n💡 Apple має структурну перевагу завдяки контролю над апаратним забезпеченням\n\n#новини #моделі",
+  "url": "https://t.me/neirokhata/139"
+ },
+ {
   "id": 135,
   "date": "2026-11-30T10:01:32+00:00",
   "title": "InclusionAI випустила нові моделі Ming-Image для дизайну",
@@ -327,26 +348,5 @@
   "title": "Ideogram 4.6: нова модель з нативним 4K та покращеним редагуванням",
   "text": "🖼️ Ideogram 4.6: нова модель з нативним 4K та покращеним редагуванням\n\nВийшла нова модель Ideogram 4.6, яка підтримує нативне 4K та має високі показники точності редагування зображень. Тепер можна змінювати деталі, не порушуючи загальну композицію, що дозволяє, наприклад, перекрашувати одяг або змінювати фон\n\nПорівняно з попередньою версією, точність редагування зросла: збереження зовнішності персонажа досягло 85%, а точне відтворення кольору — 83%. Модель також зайняла перше місце в бенчмарку Rapidata Multi-step Image Edit\n\n• Нативне 4K без апскейлинга\n• Ціна генерації від $0,008 за зображення\n• Покращена точність редагування зображень\n\n💡 Нова модель дозволяє редагувати зображення з високою точністю та якістю\n\n🔗 Більше на ideogram.ai\n#новини #моделі",
   "url": "https://t.me/neirokhata/79"
- },
- {
-  "id": 78,
-  "date": "2026-11-20T12:01:30+00:00",
-  "title": "Google випустила Stitch Loop для автоматичного моніторингу сайтів",
-  "text": "🛠️ Google випустила Stitch Loop для автоматичного моніторингу сайтів\n\nGoogle представила Stitch Loop, нового ШІ-агента, який автоматично моніторить сайти та програми. Він аналізує їх стан, знаходить помилки, пропонує рішення та пише виправлений код у хмарному середовищі\n\nАгент інтегрується з GitHub, аналітикою та відгуками користувачів. Stitch Loop має три режими роботи для забезпечення безпеки, швидкості та доступності інтерфейсу. Наразі доступний лише через лист очікування\n\n• Підтримує понад 180 інтеграцій\n• Використовує Gemini 4 Carbon та CodeMender для пошуку уразливостей\n• Пріоритет отримують підписники Google AI Ultra\n\n💡 Stitch Loop поки доступний лише через лист очікування\n\n🔗 Більше на stitch.google.com\n#новини #інструменти",
-  "url": "https://t.me/neirokhata/78"
- },
- {
-  "id": 77,
-  "date": "2026-11-20T10:01:24+00:00",
-  "title": "OpenAI запустила ChatGPT для бухгалтерії",
-  "text": "💼 OpenAI запустила ChatGPT для бухгалтерії\n\nOpenAI представила ChatGPT для бухгалтерії, який автоматизує роботу з рахунками, платежами та звітністю. Система підключається до популярних бухгалтерських платформ, таких як QuickBooks і Xero, через плагіни\n\nChatGPT може збирати фінансові документи з електронної пошти, пропонувати проводки, перевіряти транзакції та шукати невідповідності. Користувачі можуть також зберігати шаблони для звітності та перевіряти Excel-таблиці на помилки\n\n💡 Плагін Accounting доступний безкоштовно через ChatGPT для комп'ютера\n\n🔗 Більше на openai.com\n#новини #інструменти",
-  "url": "https://t.me/neirokhata/77"
- },
- {
-  "id": 76,
-  "date": "2026-11-20T07:01:37+00:00",
-  "title": "Генерація персонажів у стилі GTA VI",
-  "text": "🎮 Генерація персонажів у стилі GTA VI\n\nСпробуй перетворити фотографію на персонажа, натхненного стилем GTA VI. Промпт дозволяє зберегти риси обличчя, але адаптує зовнішність у стилі ілюстрацій гри\n\nДодай атмосферу Вайс-Сіті з відповідним фоном і графічними елементами, такими як логотип GTA VI. Це створить враження, що персонаж дійсно живе у світі гри\n\nДе запускати: Midjourney\nЯк користуватися: Завантажте фотографію, щоб перетворити її у персонажа в стилі GTA VI\n\nTransform the person in the uploaded photograph into a highly detailed, visually striking character illustration inspired by the official Grand Theft Auto VI promotional artwork and its distinctive visual aesthetic. Reimagine the person as if they were an actual character living inside the GTA VI universe, with authentic illustrated textures, bold outlines, expressive details, vibrant colors, and polished video-game promotional artwork. Preserve the person's recognizable identity, facial structure, hairstyle, skin tone, expression, and defining physical features while naturally adapting their appearance into the GTA-inspired illustrated art style. Maintain the original person's overall appearance, but allow creative freedom in styling, clothing details, accessories, and character presentation where appropriate. The character should feel like an authentic protagonist from an open-world crime-action game rather than a generic cartoon illustration. Create an immersive Vice City-inspired environment that complements the character. Use atmospheric sunset skies, tropical palm trees, stylish architecture, urban landscapes, coastal scenery, neon accents, or other cinematic surroundings that suit the subject. Introduce dramatic lighting, rich pink, purple, orange, and warm golden tones, detailed environmental elements, and the unmistakable atmosphere of a modern open-world game. Integrate a prominent Grand Theft Auto VI logo near the upper-right corner, styled like official game promotional artwork. Include authentic-looking graphic elements and a cinematic loading-screen aesthetic. Near the bottom of the composition, incorporate a subtle loading indicator with the text \"LOADING...\" and a sleek horizontal progress bar with a vibrant pink or purple gradient. Place the untouched original uploaded photograph inside a small rectangular picture-in-picture frame positioned in the bottom-right area of the main artwork. Give the inset a clean, slightly thick white border, softly rounded corners, and a subtle shadow for a raised photographic appearance. The original image must remain completely photographic and unedited, preserving its actual colors, appearance, and composition. Keep the inset clearly visible without obstructing the main character. The transformed character and cinematic environment should occupy the entire canvas, with the original photograph appearing as a smaller reference window integrated naturally into the artwork. Maintain professional composition, accurate proportions, crisp illust",
-  "url": "https://t.me/neirokhata/76"
  }
 ]
